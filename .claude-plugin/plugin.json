@@ -1,0 +1,7 @@
+{
+  "name": "social-crawler",
+  "version": "0.2.0",
+  "description": "Crawls social media videos, lists what is useful in them, fact-checks their claims, and drafts tested skills from them.",
+  "author": { "name": "Sowlat08" },
+  "license": "MIT"
+}

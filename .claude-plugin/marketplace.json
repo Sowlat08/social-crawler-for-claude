@@ -1,0 +1,12 @@
+{
+  "name": "social-crawler-for-claude",
+  "description": "Social Crawler: get the useful parts of a social media video, and check if they are true.",
+  "owner": { "name": "Sowlat08" },
+  "plugins": [
+    {
+      "name": "social-crawler",
+      "source": "./",
+      "description": "Crawls social media videos, lists what is useful in them, fact-checks their claims, and drafts tested skills from them."
+    }
+  ]
+}
